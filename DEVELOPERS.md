@@ -28,11 +28,11 @@
 
 Thank you for your interest in [Supabase](https://supabase.com) and your willingness to contribute!
 
-To ensure a positive and inclusive environment, please read our [code of conduct](https://github.com/supabase/.github/blob/main/CODE_OF_CONDUCT.md). We encourage you to explore the existing [issues](https://github.com/supabase/supabase/issues) to see how you can make a meaningful impact. This document will help you setup your development environment.
+Please read our [code of conduct](https://github.com/supabase/.github/blob/main/CODE_OF_CONDUCT.md) to help maintain a positive and inclusive environment. We encourage you to explore the existing [issues](https://github.com/supabase/supabase/issues) to see how you can make a meaningful impact. This document will help you setup your development environment.
 
 ### Install dependencies
 
-You will need to install and configure the following dependencies on your machine to build [Supabase](https://supabase.com):
+To build Supabase locally, install and configure the following dependences on your machine[Supabase](https://supabase.com):
 
 - [Git](https://git-scm.com/)
 - [Node.js v22.x or higher](https://nodejs.org)
@@ -52,7 +52,7 @@ To contribute code to [Supabase](https://supabase.com), you must fork the [Supab
 
 ### Clone the repo
 
-1. Clone your GitHub forked repo:
+1. Clone your forked Supabase repository from GitHub by running:
 
    ```sh
    git clone https://github.com/<github_username>/supabase.git
